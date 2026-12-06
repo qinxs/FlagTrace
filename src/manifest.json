@@ -30,7 +30,6 @@
     "offscreen",
     "contextMenus",
     "dns",
-    "scripting",
     "storage",
     "tabs",
     "webNavigation",
